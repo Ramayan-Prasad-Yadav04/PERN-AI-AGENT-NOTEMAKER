@@ -1,0 +1,9 @@
+typescript
+expressjs
+postgresql
+prisma
+zod
+nodejs
+reactjs
+shadCN
+tailwindcss
